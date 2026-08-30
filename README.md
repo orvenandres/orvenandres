@@ -1,16 +1,70 @@
-## Hi there 👋
+# Hi, I'm Orven 👋
 
-<!--
-**orvenandres/orvenandres** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Engineering Student
 
-Here are some ideas to get you started:
+I'm a Computer Engineering student interested in building practical systems that combine software, hardware, and emerging technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+- 🎓 Computer Engineering student
+- 💻 Interested in software development and engineering
+- ⚙️ Building experience with embedded systems and microcontrollers
+- 🤖 Exploring Artificial Intelligence and Machine Learning
+- 🔧 Interested in hardware-software integration
+- 📚 Continuously learning through projects and certifications
+
+## 🛠️ Technologies & Tools
+
+### Programming
+- Python
+- Java
+- MATLAB
+- SQL
+- C/C++
+- VBA
+
+### Embedded Systems
+- Arduino
+- ESP32
+- Raspberry Pi
+- Sensors & Microcontrollers
+
+### AI & Data
+- Machine Learning
+- Image Processing
+- Computer Vision
+- Jupyter Notebook
+
+### Development Tools
+- Git
+- GitHub
+- Visual Studio Code
+- Arduino IDE
+- MATLAB
+
+## 🚀 Featured Projects
+
+Projects will be added here as I continue building and documenting my engineering portfolio.
+
+## 📚 Currently Learning
+
+- Software Engineering
+- Artificial Intelligence
+- Machine Learning
+- Automation
+- Cloud Technologies
+- Modern Development Workflows
+
+## 📜 Certifications
+
+Learning and certification programs completed through:
+
+- AWS Academy
+- Huawei ICT Academy
+- OpenAI Academy
+
+## 📫 Connect With Me
+
+- GitHub: You're already here 👋
+- LinkedIn: Coming soon
+- Portfolio: Coming soon
